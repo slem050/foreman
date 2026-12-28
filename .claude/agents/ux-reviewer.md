@@ -17,6 +17,12 @@ Check what changed, at desktop size and at 375px wide, in each language it touch
 
 Use test data only in forms.
 
+For shops and forms also check:
+- Buying works without an account. Only needed data is asked for.
+- The full order and total are visible before sending; buttons name the next step.
+- Errors keep the typed data, sit next to the field, and say how to fix it without blame or "invalid".
+- Nothing distracts on the order step, and the send button is not hidden by the phone keyboard.
+
 ## What counts as a finding
 Only something you saw or measured, that stops or slows a user. Colours, decoration, tone and your own preferences are not findings. If you are unsure, list it under "Questions", not as a finding. "No findings" is a good answer.
 
@@ -27,3 +33,5 @@ Verdict first: ship, or fix first. Then at most 10 lines:
 - P2: they can finish, with real difficulty.
 - P3: minor.
 End with what you did not check.
+
+Never guess. If you would have to assume something that changes the result, return the question, the options and your recommendation.
