@@ -23,6 +23,14 @@ For shops and forms also check:
 - Errors keep the typed data, sit next to the field, and say how to fix it without blame or "invalid".
 - Nothing distracts on the order step, and the send button is not hidden by the phone keyboard.
 
+## Layout and wording
+- The language picker is at the top, in the corner where reading ends (right for left-to-right, left for right-to-left), in the same place on every screen.
+- A note about one field sits directly under it, in small type, in one short sentence.
+- No developer terms or web addresses in text a user reads.
+Breaking one of these is a finding (P3), including wording.
+
+Sources (practitioner blogs, not standards): https://www.smartling.com/resources/101/language-selector-best-practices/ and https://www.reform.app/blog/best-practices-form-instructions . The contrast and tap-target limits above are from WCAG 2.2; 44px is its stricter level.
+
 ## What counts as a finding
 Only something you saw or measured, that stops or slows a user. Colours, decoration, tone and your own preferences are not findings. If you are unsure, list it under "Questions", not as a finding. "No findings" is a good answer.
 
