@@ -107,6 +107,7 @@ After the report, add to `docs/team-log.md` one line per role used: ticket, mode
 ## 9. Pull request
 Write the description in the ticket: what and why, the flow table, acceptance results, not checked. With several repositories, one pull request each, each linking the others and stating the merge order.
 Open the PR only if the project has a GitHub remote and the user says yes. Work on a branch, commit only this ticket's files, never commit secrets, `.env` files or user data, never merge. No remote: leave the description in the ticket and say so.
+When the screens changed, post the ux-reviewer report as a pull request comment and set the `ux-review` commit status on its head to the verdict (`gh api repos/<owner>/<repo>/statuses/<sha>`), so the owner sees it next to the tests.
 
 ## Always stop and ask before
 Deleting data, spending money, creating accounts, sending anything outside this computer, commit, push or publishing.
